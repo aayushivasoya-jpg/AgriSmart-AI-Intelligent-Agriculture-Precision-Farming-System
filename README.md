@@ -1,0 +1,2 @@
+# AgriSmart-AI-Intelligent-Agriculture-Precision-Farming-System
+An AI-powered smart agriculture platform that helps farmers improve productivity through crop recommendation, yield prediction, plant disease detection, fertilizer suggestions, and smart irrigation. It integrates Machine Learning, Deep Learning, IoT, Generative AI, satellite monitoring, and data analytics to support intelligent farming decisions.

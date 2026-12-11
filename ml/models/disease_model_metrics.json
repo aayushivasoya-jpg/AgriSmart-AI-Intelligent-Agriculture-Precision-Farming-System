@@ -1,0 +1,14 @@
+{
+  "best_model": "NeuralNet Pathology Classifier (82-dim Visual Features)",
+  "accuracy": 1.0,
+  "classes": [
+    "Corn_Common_Rust",
+    "Healthy",
+    "Potato_Late_Blight",
+    "Rice_Leaf_Blast",
+    "Tomato_Early_Blight",
+    "Tomato_Late_Blight"
+  ],
+  "num_images": 240,
+  "feature_dim": 82
+}

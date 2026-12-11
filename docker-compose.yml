@@ -1,0 +1,30 @@
+version: "3.9"
+
+services:
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: agrismart_root_pass
+      MYSQL_DATABASE: agrismart_ai
+    ports:
+      - "3306:3306"
+    volumes:
+      - ./backend/database/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    environment:
+      DATABASE_URL: mysql+pymysql://root:agrismart_root_pass@mysql:3306/agrismart_ai
+      SECRET_KEY: change-in-production-32bytes-secret
+      JWT_SECRET_KEY: change-in-production-32bytes-jwt
+    depends_on:
+      - mysql
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
